@@ -1,0 +1,13 @@
+interface:
+  display_name: "Pretty Meals"
+  short_description: "为美食照片清理突兀杂物，并加入电影滤镜与贴合氛围的英文文案排版"
+  default_prompt: "Use $pretty-meals to create a source-faithful cinematic food poster with one oversized gently rising semi-transparent English anchor word in a scene-adaptive narrow editorial serif, meaningful scene-grounded handwritten accents and layered small type, preserved atmosphere props, and all paper tissues, food residue, meaningless partial limbs, and unrelated intrusive clutter removed."
+  icon_small: "assets/icon.svg"
+  icon_large: "assets/icon.svg"
+policy:
+  products:
+  - "chatgpt"
+  - "codex"
+  - "api"
+  - "atlas"
+  allow_implicit_invocation: true
